@@ -2,7 +2,7 @@
 
 A three-page website for a fictional electronic music festival touring Brisbane, Sydney and Melbourne. Built with HTML, CSS and JavaScript (jQuery), with a neon underwater theme, an image carousel and a mobile-friendly layout.
 
-**Live site:** [View it on GitHub Pages](LIVE_LINK_HERE)
+**Live site:** [[View it on GitHub Pages](LIVE_LINK_HERE)](https://evabxbxb.github.io/elektrik-eel-festival/)
 
 ![Home page](screenshots/home.jpg)
 
@@ -38,6 +38,6 @@ No build step. Download or clone the repo and open `index.html` in your browser.
 - The festival, lineup and artists are **fictional**. Artist and headliner images are original generated artwork, and the merchandise mock-ups were designed for this project.
 - Fonts: [Orbitron](https://github.com/theleagueof/orbitron) and [Monoton](https://fonts.google.com/specimen/Monoton), both under the SIL Open Font License (see `fonts/`).
 - [jQuery](https://jquery.com/) (MIT licence) and the Skippr carousel plugin.
-- Hero, background, location and logo images: SOURCE_HERE
+- Hero, background, location and logo images: Unsplash, Google, Pinterest
 
 Originally built for DIG103A at Torrens University Australia (2024) and updated for this portfolio.
